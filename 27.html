@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="kimly.png" alt="" width="">
+   <i> <h1>Chapter 57 
+    </h1></i>
+<div id="story">
+
+Bismarke’s Message
+<br><br>
+Bismarke received a final file.
+From Void Shadow.
+<br><br>
+“If you’re reading this… I didn’t die. I evolved.”
+Everyone froze.
+
+</div>
+<button onclick="readMale()">🔊 Male Voice</button>
+
+<button onclick="readFemale()">🔊 Female Voice</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+
+
+
+
+
+
+
+<script>
+function autoSpeak() {
+    let text = document.getElementById("story").innerText;
+
+    let speech = new SpeechSynthesisUtterance(text);
+
+    let voices = speechSynthesis.getVoices();
+
+    // pick any good default voice
+    speech.voice = voices[0] || null;
+
+    speech.rate = 1;
+    speech.pitch = 1;
+
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+}
+
+/* Try autoplay when page loads */
+window.onload = function () {
+    autoSpeak();
+};
+
+/* Backup: phones require user interaction */
+document.addEventListener("click", function startOnce() {
+    autoSpeak();
+    document.removeEventListener("click", startOnce);
+});
+</script>
+<button>
+    <a href=" 28.html"><i>Chapter 58</i></a>
+</button>
+<style>
+    h1{
+        text-align: center;
+        font-size: 60px;
+    }
+    button{
+        margin: 50px;
+        bottom: 0;
+    }
+    
+        
+body {
+  background-image: url("27.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+</style>
+    
+</style>
+</body>
+</html>

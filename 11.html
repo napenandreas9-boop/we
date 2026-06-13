@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="kimly.png" alt="" width="">
+   <i> <h1>Chapter 1 
+    </h1></i>
+<div id="story">
+
+ “The Legend Called Lil Shadow”
+ <br><br>
+That’s the exact moment it happens.
+It’s during the school announcement of the national eFootball tournament. When the invited players list is shown, “Lil Shadow” appears on screen, and everyone reacts.
+Bonzali questions it:
+<br><br>
+“Wait... isn't that Jacob's gaming name?”
+Then the tension builds until Duncan forces him to speak, and Jacob finally confirms:
+“Yes. I'm Lil Shadow.”
+<br><br>
+After that reveal, the whole school explodes with excitement and his identity as the legendary player becomes public.
+So the reveal happens directly in Chapter 31, mid-scene, in the school hall during the tournament announcement.
+
+
+</div>
+<button onclick="readMale()">🔊 Male Voice</button>
+
+<button onclick="readFemale()">🔊 Female Voice</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+
+
+
+
+
+
+
+<script>
+function autoSpeak() {
+    let text = document.getElementById("story").innerText;
+
+    let speech = new SpeechSynthesisUtterance(text);
+
+    let voices = speechSynthesis.getVoices();
+
+    // pick any good default voice
+    speech.voice = voices[0] || null;
+
+    speech.rate = 1;
+    speech.pitch = 1;
+
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+}
+
+/* Try autoplay when page loads */
+window.onload = function () {
+    autoSpeak();
+};
+
+/* Backup: phones require user interaction */
+document.addEventListener("click", function startOnce() {
+    autoSpeak();
+    document.removeEventListener("click", startOnce);
+});
+</script>
+<button>
+    <a href=" 12.html"><i>Chapter 42</i></a>
+</button>
+<style>
+    h1{
+        text-align: center;
+        font-size: 60px;
+    }
+    button{
+        margin: 50px;
+        bottom: 0;
+    }
+    
+        
+body {
+  background-image: url("11.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+</style>
+    
+</style>
+</body>
+</html>

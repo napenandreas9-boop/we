@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="kimly.png" alt="" width="">
+   <i> <h1>Chapter 1 
+    </h1></i>
+<div id="story">
+Chapter 60
+The Stranger Returns
+<br><br>
+The stranger appeared one last time.
+“You think you won?”
+Jacob stepped forward.
+“Yes.”
+<br><br>
+The stranger smiled.
+“Oracle was never the enemy.”
+He pointed at Isabella.
+“She was.”
+
+Isabella’s Truth
+<br><br>
+Isabella fell to her knees.
+“No… that’s not true.”
+But memories returned.
+<br><br>
+She wasn’t just connected to Oracle…
+She was part of its original design.
+Bismarke stepped back.
+“This changes everything…”
+<br><br>
+The Choice
+The system began collapsing.
+Oracle gave one final message:
+“Remove Isabella… or lose everything.”
+Silence.
+<br><br>
+Jacob looked at her.
+Nikita looked at him.
+Void Shadow waited.
+Then Jacob said:
+“No one gets left behind.”
+
+
+</div>
+<button onclick="readMale()">🔊 Male Voice</button>
+
+<button onclick="readFemale()">🔊 Female Voice</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+
+
+
+
+
+
+
+<script>
+function autoSpeak() {
+    let text = document.getElementById("story").innerText;
+
+    let speech = new SpeechSynthesisUtterance(text);
+
+    let voices = speechSynthesis.getVoices();
+
+    // pick any good default voice
+    speech.voice = voices[0] || null;
+
+    speech.rate = 1;
+    speech.pitch = 1;
+
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+}
+
+/* Try autoplay when page loads */
+window.onload = function () {
+    autoSpeak();
+};
+
+/* Backup: phones require user interaction */
+document.addEventListener("click", function startOnce() {
+    autoSpeak();
+    document.removeEventListener("click", startOnce);
+});
+</script>
+<button>
+    <a href=" 23.html"><i>Chapter 53</i></a>
+</button>
+<style>
+    h1{
+        text-align: center;
+        font-size: 60px;
+    }
+    button{
+        margin: 50px;
+        bottom: 0;
+    }
+    
+        
+body {
+  background-image: url("22.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+</style>
+    
+</style>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="kimly.png" alt="" width="">
+   <i> <h1>Chapter 31
+    </h1></i>
+<div id="story">
+
+
+The Hidden Past
+<br><br>
+Isabella stared at the old photograph in silence.
+Bismarke spoke softly.
+“We need answers. All of us.”
+<br><br>
+Jacob, known as Lil Shadow, stepped closer.
+“If someone is threatening you, then we deal with it together.”
+Nikita stood beside him, calm but serious.
+“No one targets my circle without consequences.”
+<br><br>
+Isabella hesitated… then finally nodded.
+“It all started in Ghana… before I left.”
+But before she could continue, her phone buzzed again.
+<br><br>
+Unknown Number:
+“You should not have shown them the photo.
+</div>
+<button onclick="readMale()">🔊 Male Voice</button>
+
+<button onclick="readFemale()">🔊 Female Voice</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+
+
+
+
+
+
+
+<script>
+function autoSpeak() {
+    let text = document.getElementById("story").innerText;
+
+    let speech = new SpeechSynthesisUtterance(text);
+
+    let voices = speechSynthesis.getVoices();
+
+    // pick any good default voice
+    speech.voice = voices[0] || null;
+
+    speech.rate = 1;
+    speech.pitch = 1;
+
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+}
+
+/* Try autoplay when page loads */
+window.onload = function () {
+    autoSpeak();
+};
+
+/* Backup: phones require user interaction */
+document.addEventListener("click", function startOnce() {
+    autoSpeak();
+    document.removeEventListener("click", startOnce);
+});
+</script>
+<button>
+    <a href=" 2.html"><i>Chapter 32</i></a>
+</button>
+<style>
+    h1{
+        text-align: center;
+        font-size: 60px;
+    }
+    button{
+        margin: 50px;
+        bottom: 0;
+    }
+    
+        
+body {
+  background-image: url("1.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+</style>
+    
+</style>
+</body>
+</html>

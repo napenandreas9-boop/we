@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="kimly.png" alt="" width="">
+   <i> <h1>Chapter 40
+    </h1></i>
+<div id="story">
+
+The Hidden Facility
+<br><br>
+They arrived at an abandoned tech building outside town.
+Inside, servers lined the walls.
+A voice echoed:
+“Welcome, Lil Shadow.”
+A massive screen turned on.
+The stranger appeared.
+<br><br>
+“I am the one behind Oracle.”
+Isabella stood beside him—calm, but not afraid.
+Jacob froze.
+“What did you do to her?”
+The stranger smiled.
+“I didn’t take her.”
+<br><br>
+“She was part of it from the beginning.”
+Silence filled the room.
+Nikita stepped forward.
+“Then you’ve made a mistake.”
+The stranger replied:
+<br><br>
+“No… I’ve completed the system.”
+And all the screens turned red.
+</div>
+<button onclick="readMale()">🔊 Male Voice</button>
+
+<button onclick="readFemale()">🔊 Female Voice</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+
+
+
+
+
+
+
+<script>
+function autoSpeak() {
+    let text = document.getElementById("story").innerText;
+
+    let speech = new SpeechSynthesisUtterance(text);
+
+    let voices = speechSynthesis.getVoices();
+
+    // pick any good default voice
+    speech.voice = voices[0] || null;
+
+    speech.rate = 1;
+    speech.pitch = 1;
+
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+}
+
+/* Try autoplay when page loads */
+window.onload = function () {
+    autoSpeak();
+};
+
+/* Backup: phones require user interaction */
+document.addEventListener("click", function startOnce() {
+    autoSpeak();
+    document.removeEventListener("click", startOnce);
+});
+</script>
+<button>
+    <a href=" 11.html"><i>Chapter 41</i></a>
+</button>
+<style>
+    h1{
+        text-align: center;
+        font-size: 60px;
+    }
+    button{
+        margin: 50px;
+        bottom: 0;
+    }
+    
+        
+body {
+  background-image: url("10.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+</style>
+    
+</style>
+</body>
+</html>
